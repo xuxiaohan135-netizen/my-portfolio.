@@ -1,0 +1,15 @@
+const items = document.querySelectorAll('.fade');
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('show');
+    }
+  });
+});
+
+items.forEach(i => observer.observe(i));
+
+function scrollToWorks() {
+  document.getElementById("works").scrollIntoView({ behavior: "smooth" });
+}

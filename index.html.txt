@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>作品集</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <h1 class="fade">你的名字</h1>
+  <p class="fade">视觉设计 / 视频创作</p>
+  <button onclick="scrollToWorks()">查看作品</button>
+</section>
+
+<!-- WORKS -->
+<section id="works">
+
+  <div class="panel fade">
+    <img src="images/1.jpg">
+  </div>
+
+  <div class="panel fade">
+    <img src="images/2.jpg">
+  </div>
+
+  <div class="panel fade">
+    <img src="images/3.jpg">
+  </div>
+
+</section>
+
+<!-- VIDEO -->
+<section class="video-section fade">
+  <h2>视频作品</h2>
+
+  <video controls src="videos/demo.mp4"></video>
+</section>
+
+<!-- ABOUT -->
+<section class="about fade">
+  <h2>关于我</h2>
+  <p>视觉设计 / 视频剪辑 / 品牌视觉表达</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
